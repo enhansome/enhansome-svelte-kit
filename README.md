@@ -64,16 +64,16 @@ and good baked-in conventions and constructs to support common web app needs. It
 * [SvelteKit Auth](https://github.com/Dan6erbond/sk-auth) ⭐ 571 | 🐛 32 | 🌐 TypeScript | 📅 2022-10-16 - Authentication library for use with SvelteKit featuring built-in OAuth providers and zero restriction customization(like NextAuth)
 * [SvelteKit Starter Kit](https://github.com/one-aalam/svelte-starter-kit/tree/auth-supabase) ⭐ 450 | 🐛 9 | 🌐 Svelte | 📅 2023-01-01(with [Supabase.io](https://supabase.io/) Auth, Storage, etc.)
 * [SvelteKit on Edge(Vercel)](https://github.com/Rich-Harris/sveltekit-on-the-edge) ⭐ 225 | 🐛 2 | 🌐 Svelte | 📅 2023-02-21
-* [SvelteKit with Web3](https://github.com/wighawag/jolly-roger) ⭐ 204 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02
+* [SvelteKit with Web3](https://github.com/wighawag/jolly-roger) ⭐ 204 | 🐛 3 | 🌐 TypeScript | 📅 2027-01-01
 * [SvelteKit with Firebase](https://github.com/CaptainCodeman/sveltekit-example) ⭐ 151 | 🐛 0 | 🌐 TypeScript | 📅 2022-12-14
-* [SvelteKit with tRPC](https://github.com/icflorescu/trpc-sveltekit-example) ⭐ 141 | 🐛 0 | 🌐 Svelte | 📅 2023-08-03 - A sample SvelteKit application built to illustrate the usage of ✨ trpc-sveltekit
-* SvelteKit with Stripe [#1](https://github.com/srmullen/sveltekit-stripe) ⭐ 129 | 🐛 4 | 🌐 Svelte | 📅 2024-02-17 and [#2](https://github.com/joshnuss/svelte-stripe-js) ⭐ 492 | 🐛 9 | 🌐 Svelte | 📅 2026-08-14
+* [SvelteKit with tRPC](https://github.com/icflorescu/trpc-sveltekit-example) ⭐ 140 | 🐛 0 | 🌐 Svelte | 📅 2023-08-03 - A sample SvelteKit application built to illustrate the usage of ✨ trpc-sveltekit
+* SvelteKit with Stripe [#1](https://github.com/srmullen/sveltekit-stripe) ⭐ 129 | 🐛 4 | 🌐 Svelte | 📅 2024-02-17 and [#2](https://github.com/joshnuss/svelte-stripe-js) ⭐ 493 | 🐛 6 | 🌐 Svelte | 📅 2026-12-22
 * [SvelteKit + Firebase Library](https://github.com/jacobbowdoin/sveltefirets) ⭐ 80 | 🐛 0 | 🌐 TypeScript | 📅 2024-04-24([docs](https://sveed.dev/docs/sveltefirets))
 * [SvelteKit with PostgREST](https://github.com/guyromm/svelte-postgrest-template) ⭐ 65 | 🐛 0 | 🌐 Svelte | 📅 2025-01-12 - Svelte/SvelteKit + PostgREST + EveryLayout + social auth starter template
 * [SvelteKit with NetlifyCMS](https://github.com/buhrmi/sveltekit-netlify-cms) ⭐ 58 | 🐛 1 | 🌐 HTML | 📅 2022-04-09
 * [SvelteKit with oAuth2](https://github.com/MacFJA/svelte-oauth2) ⭐ 43 | 🐛 5 | 🌐 TypeScript | 📅 2022-09-24
 * [SvelteKit with Magic Link](https://github.com/srmullen/sveltekit-magic) ⭐ 40 | 🐛 3 | 🌐 Svelte | 📅 2022-03-27(with [magic.link](https://magic.link/)
-* [SvelteKit with Notion](https://github.com/one-aalam/svelte-notion-kit) ⭐ 36 | 🐛 2 | 🌐 Svelte | 📅 2021-07-30
+* [SvelteKit with Notion](https://github.com/one-aalam/svelte-notion-kit) ⭐ 35 | 🐛 2 | 🌐 Svelte | 📅 2021-07-30
 * [SvelteKit on Edge(Cloudflare Workers)](https://github.com/hazcod/cloudflare-workers-svelte) ⭐ 18 | 🐛 23 | 🌐 Svelte | 📅 2025-12-12
 * [SvelteKit with Solana](https://github.com/silvestrevivo/solana-svelte-wallet) ⭐ 9 | 🐛 0 | 🌐 Svelte | 📅 2021-10-17
 * [SvelteKit with Metamask/Unlock-Protocol](https://github.com/novum-insights/sveltekit-unlock-firebase) ⭐ 7 | 🐛 1 | 🌐 TypeScript | 📅 2022-02-25
@@ -88,11 +88,11 @@ and good baked-in conventions and constructs to support common web app needs. It
 ## Adapters
 
 * [Bun](https://github.com/gornostay25/svelte-adapter-bun) ⚠️ Archived
-* [Deno](https://github.com/pluvial/svelte-adapter-deno) ⭐ 352 | 🐛 10 | 🌐 JavaScript | 📅 2024-08-09
+* [Deno](https://github.com/pluvial/svelte-adapter-deno) ⭐ 351 | 🐛 10 | 🌐 JavaScript | 📅 2024-08-09
 * [Firebase](https://github.com/jthegedus/svelte-adapter-firebase) ⭐ 286 | 🐛 19 | 🌐 JavaScript | 📅 2025-06-10
 * [Azure SWA](https://github.com/geoffrich/svelte-adapter-azure-swa) ⭐ 154 | 🐛 22 | 🌐 JavaScript | 📅 2025-11-26
-* [Chrome Extension](https://github.com/michmich112/sveltekit-adapter-chrome-extension) ⭐ 154 | 🐛 11 | 🌐 JavaScript | 📅 2026-05-06
-* [AWS Lambda](https://github.com/yarbsemaj/sveltekit-adapter-lambda) ⭐ 81 | 🐛 10 | 🌐 TypeScript | 📅 2024-06-12
+* [Chrome Extension](https://github.com/michmich112/sveltekit-adapter-chrome-extension) ⭐ 153 | 🐛 10 | 🌐 JavaScript | 📅 2026-05-06
+* [AWS Lambda](https://github.com/yarbsemaj/sveltekit-adapter-lambda) ⭐ 81 | 🐛 11 | 🌐 TypeScript | 📅 2024-06-12
 * [AppEngine](https://github.com/HalfdanJ/svelte-adapter-appengine) ⭐ 73 | 🐛 15 | 🌐 JavaScript | 📅 2025-05-19
 * [Express](https://github.com/mankins/svelte-adapter-express) ⚠️ Archived
 * [Wordpress Shortcode](https://github.com/tomatrow/sveltekit-adapter-wordpress-shortcode) ⭐ 34 | 🐛 1 | 🌐 JavaScript | 📅 2022-10-02
@@ -119,9 +119,9 @@ List of tools that simplify SvelteKit DX further
 
 ## Enhancers/Extensions
 
-* [tRPC SvelteKit](https://github.com/icflorescu/trpc-sveltekit) ⭐ 834 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-14
-* [SvelteKit SVG](https://github.com/poppa/sveltekit-svg) ⭐ 299 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-10 - SvelteKit plugin that makes it possible to import SVG files as Svelte components, inline SVG code or urls
-* [SvelteKit Embed Components](https://github.com/spences10/sveltekit-embed) ⭐ 239 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-02
+* [tRPC SvelteKit](https://github.com/icflorescu/trpc-sveltekit) ⭐ 834 | 🐛 0 | 🌐 TypeScript | 📅 2027-01-01
+* [SvelteKit SVG](https://github.com/poppa/sveltekit-svg) ⭐ 298 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-10 - SvelteKit plugin that makes it possible to import SVG files as Svelte components, inline SVG code or urls
+* [SvelteKit Embed Components](https://github.com/spences10/sveltekit-embed) ⭐ 239 | 🐛 11 | 🌐 TypeScript | 📅 2027-01-01
 * [Svelte Kit Cookie Session](https://github.com/pixelmund/svelte-kit-cookie-session) ⭐ 190 | 🐛 0 | 🌐 TypeScript | 📅 2025-01-07 - Encrypted "stateless" cookie sessions for SvelteKit
 * [Themes - Dark Mode](https://github.com/beynar/svelte-themes) ⭐ 78 | 🐛 3 | 🌐 TypeScript | 📅 2026-03-11
 * [Metawrite SDK](https://github.com/koodeau/metawrite) ⭐ 26 | 🐛 3 | 🌐 Svelte | 📅 2023-03-07
@@ -130,11 +130,11 @@ List of tools that simplify SvelteKit DX further
 
 ### Open-Source Projects
 
-* [Coolify](https://github.com/coollabsio/coolify) ⭐ 67,509 | 🐛 42 | 🌐 PHP | 📅 2026-12-02 - An open-source & self-hostable Heroku / Netlify alternative.
-* [evidence.dev](https://github.com/evidence-dev/evidence) ⭐ 7,163 | 🐛 47 | 🌐 TypeScript | 📅 2026-12-01 - Business Intelligence for Modern Data Teams
-* [MacOS Web](https://github.com/puruvj/macos-web) ⭐ 2,688 | 🐛 47 | 🌐 Svelte | 📅 2026-07-05 - Replicates some of the Mac OS(Monterey, at the time of writing)'s desktop experience on web, using Svelte!
-* [Svelte Commerce](https://github.com/itswadesh/svelte-commerce) ⭐ 1,832 | 🐛 1 | 🌐 Svelte | 📅 2026-12-02
-* [Other Awesome Svelte-kit Projects](https://github.com/janosh/awesome-svelte-kit) ⭐ 1,333 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29
+* [Coolify](https://github.com/coollabsio/coolify) ⭐ 68,905 | 🐛 162 | 🌐 PHP | 📅 2027-01-01 - An open-source & self-hostable Heroku / Netlify alternative.
+* [evidence.dev](https://github.com/evidence-dev/evidence) ⭐ 7,245 | 🐛 66 | 🌐 TypeScript | 📅 2026-12-31 - Business Intelligence for Modern Data Teams
+* [MacOS Web](https://github.com/puruvj/macos-web) ⭐ 2,696 | 🐛 47 | 🌐 Svelte | 📅 2026-07-05 - Replicates some of the Mac OS(Monterey, at the time of writing)'s desktop experience on web, using Svelte!
+* [Svelte Commerce](https://github.com/itswadesh/svelte-commerce) ⭐ 1,841 | 🐛 1 | 🌐 Svelte | 📅 2027-01-01
+* [Other Awesome Svelte-kit Projects](https://github.com/janosh/awesome-svelte-kit) ⭐ 1,332 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-29
 * [Beatbump](https://github.com/snuffyDev/Beatbump) ⚠️ Archived - Alternative YouTube Music frontend built with Svelte/SvelteKit
 * [Workers KV GUI](https://github.com/cloudflare/workerskv.gui) ⭐ 315 | 🐛 18 | 🌐 Svelte | 📅 2026-04-23 - Desktop client for Cloudflare's Worker KV, built using SvelteKit and an Electron-like Rust based desktop app builder [Tauri](https://tauri.studio/en/) [(write-up)](https://css-tricks.com/how-i-built-a-cross-platform-desktop-application-with-svelte-redis-and-rust/)
 * [SveltePress](https://github.com/GeopJr/SveltePress) ⚠️ Archived - documentation tool built on top of SvelteKit,
@@ -153,7 +153,7 @@ List of tools that simplify SvelteKit DX further
 
 ### Websites/Apps
 
-* [Files](https://files.community/)([source](https://github.com/files-community/website) ⭐ 468 | 🐛 6 | 🌐 Svelte | 📅 2026-11-29) - 3rd Party File Manager for Windows
+* [Files](https://files.community/)([source](https://github.com/files-community/website) ⭐ 467 | 🐛 6 | 🌐 Svelte | 📅 2026-12-27) - 3rd Party File Manager for Windows
 * [sveltesummit.com](https://sveltesummit.com/)
 * [radiofrance.fr](https://www.radiofrance.fr/)
 * [leveluptutorials.com](https://leveluptutorials.com/)
@@ -187,4 +187,4 @@ List of tools that simplify SvelteKit DX further
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
